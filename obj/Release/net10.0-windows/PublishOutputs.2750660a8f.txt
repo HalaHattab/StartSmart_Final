@@ -1,0 +1,5 @@
+C:\Users\SS\OneDrive\Desktop\Advance Project\StartSmart.exe
+C:\Users\SS\OneDrive\Desktop\Advance Project\StartSmart.dll
+C:\Users\SS\OneDrive\Desktop\Advance Project\StartSmart.deps.json
+C:\Users\SS\OneDrive\Desktop\Advance Project\StartSmart.runtimeconfig.json
+C:\Users\SS\OneDrive\Desktop\Advance Project\StartSmart.pdb

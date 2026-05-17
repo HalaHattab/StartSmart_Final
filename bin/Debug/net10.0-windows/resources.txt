@@ -1,0 +1,4 @@
+W3Schools|www.w3schools.com
+LeetCode|www.leetcode.com
+CodeCombat|https://codecombat.com
+freeCodeCamp|www.freecodecamp.org
